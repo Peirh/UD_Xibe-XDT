@@ -2573,7 +2573,7 @@
 
 # sent_id = textbook5-sjo_13
 # text = ᡩᡝᠨ ᠪᠠᡩᡝ ᡞᠯᡞᡫᡞ ᡨᡠᠸᠠᡥᠠᡩᡝ ᡤᡠᠪᠴᡞ ᡥᠣᡨᠣᠨ ᡞᠰᡞᠨᠠᡥᠠᠯᠠ ᠪᠠᡩᡝ ᠨᡞᠣᠸᠠᡢᡤᡞᠶᠠᠨ ᡥᠠᡞᠯᠠᠨ ︐ ᡞᠰᡞᠨᠠᡥᠠᠯᠠ ᠪᠠᡩᡝ ᠠᠮᠪᠠ ᠯᡝᠣᠰᡝ ᠰᠠᠪᡠᠮᠪᡞ ︒
-# text[trans] = den bade ilifi tuwahade gubci hoton isinahala bade niowanggiyan hailan , isinihala bade amba leose sabumbi .
+# text[trans] = den bade ilifi tuwahade gubci hoton isinahala bade niowanggiyan hailan , isinahala bade amba leose sabumbi .
 # text[chn] = 站在高处一看，全城到处是绿树，到处是大楼。
 # text[eng] = Observing from high spots, the whole city green trees are all over everywhere, tall buildings are all over everywhere.
 1	ᡩᡝᠨ	ᡩᡝᠨ	ADJ	_	_	2	amod	_	Translit=den
@@ -2732,7 +2732,7 @@
 6	︐	︐	PUNCT	_	_	5	punct	_	Translit=,
 7	ᠠᡤᠠ	ᠠᡤᠠ	NOUN	_	_	8	nsubj	_	Translit=aga
 8	ᡩᠠᠮᡝ	ᡩᠠᠮᠪᡞ	VERB	_	Aspect=Imp|VerbForm=Conv	9	advcl	_	Translit=dame
-9	ᡩᡝᠷᡞᠪᡠᡥᡝ	ᡩᡝᠷᡞᠮᠪᡞ	VERB	_	Tense=Past|VerbForm=Fin|Voice=Cau	0	root	_	Translit=deibuhe
+9	ᡩᡝᠷᡞᠪᡠᡥᡝ	ᡩᡝᠷᡞᠮᠪᡞ	VERB	_	Tense=Past|VerbForm=Fin|Voice=Cau	0	root	_	Translit=deribuhe
 10	︒	︒	PUNCT	_	_	9	punct	_	Translit=.
 
 # sent_id = textbook5-sjo_22
@@ -3160,7 +3160,7 @@
 
 # sent_id = textbook5-sjo_45
 # text = ᡝᠮᡠ ᡠᡪᡠᡞ ᡪᠠᠯᡠ ᡧᠠᠶᠠᠨ ᡫᡠᠨᡞᠶᡝᡥᡝᡢᡤᡝ ᠰᠠᡣᡩᠠ ᠮᠠᠮᠠ ᡪᡠᠷᡠ ᡤᠠᠯᠠ ᡨᡝᡞᡫᡠᠨ ᠪᡝ ᠰᡠᡪᠠᡫᡞ ︐ ᡫᡞᠰᠠ ᠪᡝ ᡝᠮᡠ ᡥᠣᡥᠣᡢᡤᠣ ᡥᠠᡞᠯᠠᠨ ᡩᡝ ᠨᡞᡣᡝᠪᡠᡫᡞ ︐ ᡫᠠᡞᡥᠠᠴᠠᠮᠪᡞᠮᡝ ᡣᡞᠷᡞᠪᠠ ᠮᡠᡪᡞᠨ ᡞ ᠠᠯᡞᠶᠠᠮᡥᠠᠪᡞ ︒
-# text[trans] = emu ujui jalu šayan funiyehengge sakda mama juru gala teifun be sujafi , fisa be emu gohonggo hailan de nikebufi , faihacambime kiriba mujin i aliyamhabi .
+# text[trans] = emu ujui jalu šayan funiyehengge sakda mama juru gala teifun be sujafi , fisa be emu hohonggo hailan de nikebufi , faihacambime kiriba mujin i aliyamhabi .
 # text[chn] = 一位满头银发的老奶奶，双手拄着拐杖，背靠着棵洋槐树，焦急而耐心地等待着。
 # text[eng] = A hoary-haired old lady, two hands held a walking stick, leaned on a locust tree on her back, was anxiously and patiently waiting.
 1	ᡝᠮᡠ	ᡝᠮᡠ	NUM	_	NumType=Card	7	nummod	_	Translit=emu
@@ -3834,7 +3834,7 @@
 
 # sent_id = textbook5-sjo_71
 # text = ᡨᡝᠷᡝ ᡝᠮᡩᡝᠷᡝᡞ ᡝᠯᡪᡝᠷᡝ ᠮᡝᠶᡝᠨ ᡞ ᡝᠮᡤᡞ ᡨᡝᠮᡧᡝᠨᡩᡠᠮᡝ ︐ ᡝᠮᡩᡝᠷᡝᡞ ᡞᠯᡞ ᡪᡞᠶᠠᡢᡪᡞᠶᡠᠨ ᡩᡝ ᠮᡠᡣᡝᡞ ᠠᡞᠰᡞ ᠪᡝ ᠶᡝᠨᡩᡝᠪᡠᠮᡝ ᠪᠠᠨᠠ ᠰᡠᡣᠰᠠᠯᠠᠮᡝ ᡠᠰᡞᠨ ᡨᠠᠷᡞᠷᡝᡢᡤᡝ ︐ ᡠᡪᠠᠨ ᡪᡝᠴᡝᠨ ᠰᡝᠷᡝᠮᡧᡝᠨ ᠪᡝ ᠠᡣᡩᡠᠯᠠᠷᠠ ᡪᠠᡞ ᡤᡠᠷᡠᠨ ᠪᠣᡩᠣᡤᠣᠨ ᡞᠷᡤᡝᠨ ᠪᠠᠨᡪᡞᠨ ᡩᡝ ᡠᡪᡝᠨ ᠠᠮᠪᠠ ᡤᡡᠨᡞᠷᡤᠠᠨ ᠪᡞᠰᡞᠷᡝᠪᡝ ᡤᡝᡨᡠᡣᡝᠯᡝᠮᡝ ᠨᠠᠷᡥᡡᡧᠠᠮᡝ ᡫᡞᠰᡝᠮᠪᡠᠮᡝ ᠠᠯᠠᡫᡞ ︐ ᡣᡝᠮᡠᠨᡞ ᡤᡝᠯᡞ ᡞᠨᡞ ᠪᡝᠶᡝᡞ ᡠᠶᡠᠨ ᡠᡣᠰᡠᠨ ᡝᠷᡤᡝᠨ ᡪᠠᠯᡤᠠᠨ ᠪᡝ ᠰᡞᡩᡝᠨ ᡩᡝ ᠰᡞᠨᡩᠠᡫᡞ ︐ ᠨᠠᡩᠠᠨ ᠠᠨᡞᠶᠠ ᡩᡝ ᠸᡝᡞᠯᡝᠨ ᠪᡝ ᠸᠠᡪᡞᠪᡠᠮᠪᡞ ᠰᡝᠮᡝ ᠠᡣᡩᡠᠯᠠᡥᠠ ︒
-# text[trans] = tere emderei eljere meyen i emgi temšendume , emderei ili jiyangjiyun de mukei aisi be yendebume bana suksalame usin tarirengge , ujan jecen seremšen be akdulara jai gurun bodogon irgen banjin de ujen amba gvnirgan bisirebe getukeleme narhvšame fisembume alafi , kemuni geli ini beyei ujun uksun ergen jalgan be siden de sindafi , nadan aniya de weilen be wajibumbi seme akdulaha .
+# text[trans] = tere emderei eljere meyen i emgi temšendume , emderei ili jiyangjiyun de mukei aisi be yendebume bana suksalame usin tarirengge , ujan jecen seremšen be akdulara jai gurun bodogon irgen banjin de ujen amba gvnirgan bisirebe getukeleme narhvšame fisembume alafi , kemuni geli ini beyei uyun uksun ergen jalgan be siden de sindafi , nadan aniya de weilen be wajibumbi seme akdulaha .
 # text[chn] = 他一方面与反对派作斗争，一方面向伊利将军申述兴修水利垦荒造田对巩固边防与国计民生的重大意义，并以自己的九族身家性命做担保，保证七年内完工。
 # text[eng] = He on one hand fought against the opposite faction, on the other hand explained clearly to the Ili General the great significance for strengthening the border and assisting people's livelihood of building water conservancy and reclaiming the farmland, and used his own nine clan's lives as guarantee, and promised to complete the project within seven years.
 1	ᡨᡝᠷᡝ	ᡨᡝᠷᡝ	PRON	_	Number=Sing|Person=3|PronType=Prs	7	nsubj	_	Translit=tere
